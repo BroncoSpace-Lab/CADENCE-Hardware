@@ -2205,6 +2205,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 74.93) (xy 46.99 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0541fc82-d185-42a4-b571-3ebba551940c")
+	)
+	(wire
+		(pts
 			(xy 62.23 49.53) (xy 62.23 67.31)
 		)
 		(stroke
@@ -2275,16 +2285,6 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 69.85) (xy 50.8 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e9d8541-b3d3-4226-9eaa-cc4cf249a004")
-	)
-	(wire
-		(pts
 			(xy 137.16 72.39) (xy 137.16 73.66)
 		)
 		(stroke
@@ -2335,6 +2335,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 69.85) (xy 50.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "591bf437-aaf2-43f2-bdad-4dbcc646927a")
+	)
+	(wire
+		(pts
 			(xy 72.39 67.31) (xy 88.9 67.31)
 		)
 		(stroke
@@ -2365,7 +2375,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 87.63) (xy 59.69 87.63)
+			(xy 46.99 87.63) (xy 59.69 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2575,7 +2585,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 77.47) (xy 45.72 87.63)
+			(xy 46.99 82.55) (xy 46.99 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2732,6 +2742,30 @@
 			(justify left bottom)
 		)
 		(uuid "f41f98fb-0d84-4bb2-868a-7913e5d2eb20")
+	)
+	(global_label "BT2+"
+		(shape input)
+		(at 46.99 74.93 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1a7497ed-9f54-4c2a-9822-75dd7d9db3f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.9853 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "X_UART2_RX"
 		(shape input)
@@ -4245,7 +4279,7 @@
 	)
 	(symbol
 		(lib_id "Device:Battery_Cell")
-		(at 45.72 74.93 0)
+		(at 46.99 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4256,7 +4290,7 @@
 		(fields_autoplaced yes)
 		(uuid "f13585c2-abe4-439d-b708-a04a6ffec782")
 		(property "Reference" "BT2"
-			(at 49.53 71.8184 0)
+			(at 50.8 76.8984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4267,7 +4301,7 @@
 			)
 		)
 		(property "Value" "Battery_Cell"
-			(at 49.53 74.3584 0)
+			(at 50.8 79.4384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4278,7 +4312,7 @@
 			)
 		)
 		(property "Footprint" "3VBatteryCell:BAT-SMD_MY-2032-11"
-			(at 45.72 73.406 90)
+			(at 46.99 78.486 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4289,7 +4323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 45.72 73.406 90)
+			(at 46.99 78.486 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4300,7 +4334,7 @@
 			)
 		)
 		(property "Description" "Single-cell battery"
-			(at 45.72 74.93 0)
+			(at 46.99 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
