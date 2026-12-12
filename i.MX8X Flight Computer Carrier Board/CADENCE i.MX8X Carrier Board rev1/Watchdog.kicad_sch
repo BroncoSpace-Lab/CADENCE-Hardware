@@ -2750,6 +2750,10 @@
 		(color 0 0 0 0)
 		(uuid "f684c0f8-fcd4-4fd8-9791-04c678aad682")
 	)
+	(no_connect
+		(at 306.07 73.66)
+		(uuid "fb6335e3-ea64-44eb-80d4-e4a4f701cea1")
+	)
 	(wire
 		(pts
 			(xy 127 111.76) (xy 127 110.49)
