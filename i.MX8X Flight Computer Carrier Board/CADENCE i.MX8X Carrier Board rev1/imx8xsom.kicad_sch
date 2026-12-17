@@ -16181,6 +16181,30 @@
 			)
 		)
 	)
+	(global_label "BT1"
+		(shape input)
+		(at 205.74 186.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f90fa75-82b1-49c7-8e6f-14156831376f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 199.3077 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "VCC_LDO_SD1"
 		(shape output)
 		(at 71.12 62.23 180)

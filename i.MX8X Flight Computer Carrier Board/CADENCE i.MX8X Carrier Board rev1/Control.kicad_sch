@@ -3298,7 +3298,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_DIP_x01"
+		(property "Value" "COM08337"
 			(at 43.18 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)

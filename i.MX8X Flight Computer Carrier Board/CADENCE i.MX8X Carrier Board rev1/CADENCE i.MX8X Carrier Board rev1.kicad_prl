@@ -32,7 +32,6 @@
     "visible_items": [
       "vias",
       "footprint_anchors",
-      "ratsnest",
       "grid",
       "footprints_front",
       "footprints_back",
@@ -48,7 +47,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_f7ffffff",
     "zone_display_mode": 0
   },
   "git": {
@@ -95,20 +94,20 @@
       13
     ],
     "col_widths": [
-      221,
-      209,
-      149,
-      120,
-      130,
-      152,
-      132,
-      126,
-      130,
-      130,
-      154,
-      152,
-      138,
-      154
+      147,
+      139,
+      99,
+      80,
+      87,
+      101,
+      88,
+      84,
+      87,
+      87,
+      103,
+      101,
+      92,
+      103
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
