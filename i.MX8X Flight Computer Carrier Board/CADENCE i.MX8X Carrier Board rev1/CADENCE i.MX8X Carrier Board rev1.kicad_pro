@@ -60,10 +60,10 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
-          "min_thickness": 0.3,
-          "pad_connection": 2,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -78,7 +78,7 @@
         {
           "gap": 0.2032,
           "via_gap": 0.2032,
-          "width": 0.1189
+          "width": 0.3076
         }
       ],
       "drc_exclusions": [],
@@ -182,7 +182,7 @@
       "teardrop_parameters": [
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 1,
+          "td_curve_segcount": 0,
           "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
@@ -194,7 +194,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 1,
+          "td_curve_segcount": 0,
           "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
@@ -206,7 +206,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 1,
+          "td_curve_segcount": 0,
           "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
@@ -288,7 +288,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.0"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -546,9 +546,9 @@
       {
         "bus_width": 12,
         "clearance": 0.2,
-        "diff_pair_gap": 0.2032,
+        "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.1189,
+        "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -563,26 +563,16 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.3,
-        "diff_pair_gap": 0.2032,
-        "diff_pair_width": 0.1189,
-        "name": "ETHERNET",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "tuning_profile": ""
-      },
-      {
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.2032,
-        "diff_pair_width": 0.1529,
+        "diff_pair_width": 0.2695,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
         "name": "USB",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
@@ -596,6 +586,36 @@
     },
     "net_colors": {},
     "netclass_assignments": {
+      "/FTDI/DEBUG_USB_DN": [
+        "DP_90R"
+      ],
+      "/FTDI/DEBUG_USB_DP": [
+        "DP_90R"
+      ],
+      "ETH1_A_TX_N": [
+        "DP_100R"
+      ],
+      "ETH1_A_TX_P": [
+        "DP_100R"
+      ],
+      "ETH1_B_TX_N": [
+        "DP_100R"
+      ],
+      "ETH1_B_TX_P": [
+        "DP_100R"
+      ],
+      "ETH1_C_TXCLK_N": [
+        "DP_100R"
+      ],
+      "ETH1_C_TXCLK_P": [
+        "DP_100R"
+      ],
+      "ETH1_D_RXDV_N": [
+        "DP_100R"
+      ],
+      "ETH1_D_RXDV_P": [
+        "DP_100R"
+      ],
       "X_ETH0_A_TX_N": [
         "DP_100R"
       ],
@@ -922,12 +942,6 @@
           "label": "Price",
           "name": "Price",
           "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer",
-          "name": "Manufacturer",
-          "show": false
         }
       ],
       "filter_string": "",
@@ -967,14 +981,6 @@
       "version": 1
     },
     "net_format_name": "",
-    "ngspice": {
-      "fix_include_paths": true,
-      "meta": {
-        "version": 0
-      },
-      "model_mode": 4,
-      "workbook_filename": ""
-    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -991,16 +997,16 @@
       {
         "filename": "CADENCE i.MX8X Carrier Board rev1.kicad_sch",
         "name": "CADENCE i.MX8X Carrier Board rev1",
-        "uuid": "de284495-d382-47cb-b528-76e440980d40"
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "#FLG15,#PWR23,#PWR69-77,C52-59,D10-12,JP4,R66-82,TP19,TP24-28,U13",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
       "de284495-d382-47cb-b528-76e440980d40",
-      "CADENCE i.MX8X Carrier Board rev1"
+      "Root"
     ],
     [
       "f5f49c98-aaea-4f03-a1b3-a277d1d06600",
@@ -1073,10 +1079,6 @@
     [
       "4938050c-5b8c-41b8-adac-d01ada43934d",
       "SOM Signals 2"
-    ],
-    [
-      "dd85c794-6fca-41a5-9d1d-ca1ac1eccd18",
-      "Watchdog1"
     ]
   ],
   "text_variables": {},
